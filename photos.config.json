@@ -1,0 +1,417 @@
+{
+  "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/chinese-paperpail (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+  "photos": [
+    {
+      "name": "pail-general",
+      "master": "generated/pail-general",
+      "ratio": "4:5",
+      "width": 1600,
+      "widths": [
+        240,
+        360,
+        540,
+        800,
+        1200,
+        1600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "An open white takeout pail heaped with glossy General Tso’s chicken, dried chiles and broccoli, two chopsticks standing in it",
+      "anchor": "bottom"
+    },
+    {
+      "name": "pail-lomein",
+      "master": "generated/pail-lomein",
+      "ratio": "16:9",
+      "width": 2688,
+      "widths": [
+        640,
+        960,
+        1440,
+        1920,
+        2688
+      ],
+      "avif": true,
+      "alt": "Chopsticks lift a tall curtain of roast pork lo mein out of a white pail, steaming against solid red",
+      "position": "centre"
+    },
+    {
+      "name": "pail-lomein-tall",
+      "master": "generated/pail-lomein-tall",
+      "ratio": "9:16",
+      "width": 1440,
+      "widths": [
+        480,
+        720,
+        1080,
+        1440
+      ],
+      "avif": true,
+      "alt": "Chopsticks lift a tall curtain of roast pork lo mein out of a white pail, steaming against solid red",
+      "position": "centre"
+    },
+    {
+      "name": "wok",
+      "master": "generated/wok",
+      "ratio": "3:2",
+      "width": 2000,
+      "widths": [
+        480,
+        800,
+        1200,
+        1600,
+        2000
+      ],
+      "avif": true,
+      "alt": "Roast pork fried rice flying out of a black steel wok against solid red",
+      "position": "centre"
+    },
+    {
+      "name": "egg-rolls",
+      "master": "generated/egg-rolls",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Three blistered egg rolls, one cut open to show roast pork and cabbage"
+    },
+    {
+      "name": "scallion-pancake",
+      "master": "generated/scallion-pancake",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A flaky scallion pancake cut in six, with a cup of soy sauce"
+    },
+    {
+      "name": "dumplings",
+      "master": "generated/dumplings",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Eight dumplings browned on one side, with soy and scallion sauce"
+    },
+    {
+      "name": "sesame-noodles",
+      "master": "generated/sesame-noodles",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of cold sesame noodles with cucumber and crushed peanuts"
+    },
+    {
+      "name": "boneless-ribs",
+      "master": "generated/boneless-ribs",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A tray of sliced boneless spare ribs, dark red and shining"
+    },
+    {
+      "name": "wonton-soup",
+      "master": "generated/wonton-soup",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A quart of wonton soup with roast pork and bok choy"
+    },
+    {
+      "name": "lo-mein",
+      "master": "generated/lo-mein",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of roast pork lo mein"
+    },
+    {
+      "name": "mei-fun",
+      "master": "generated/mei-fun",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of curry-yellow Singapore mei fun with shrimp and roast pork"
+    },
+    {
+      "name": "fried-rice",
+      "master": "generated/fried-rice",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail overflowing with roast pork fried rice"
+    },
+    {
+      "name": "egg-foo-young",
+      "master": "generated/egg-foo-young",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Two egg foo young patties under brown gravy"
+    },
+    {
+      "name": "kung-pao",
+      "master": "generated/kung-pao",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of kung pao chicken with peanuts and dried chiles"
+    },
+    {
+      "name": "sweet-sour",
+      "master": "generated/sweet-sour",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of sweet and sour chicken, with a cup of the red sauce"
+    },
+    {
+      "name": "sesame-chicken",
+      "master": "generated/sesame-chicken",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of sesame chicken with broccoli"
+    },
+    {
+      "name": "beef-broccoli",
+      "master": "generated/beef-broccoli",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of beef with broccoli in brown sauce"
+    },
+    {
+      "name": "shrimp-broccoli",
+      "master": "generated/shrimp-broccoli",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of shrimp with broccoli in white garlic sauce"
+    },
+    {
+      "name": "string-beans",
+      "master": "generated/string-beans",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pail of blistered string beans with dried chiles"
+    },
+    {
+      "name": "mapo-tofu",
+      "master": "generated/mapo-tofu",
+      "ratio": "1:1",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A container of mapo tofu, brick red, with scallions"
+    },
+    {
+      "name": "combo",
+      "master": "generated/combo",
+      "ratio": "4:3",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A combination plate: General Tso’s chicken, roast pork fried rice and an egg roll"
+    },
+    {
+      "name": "lunch",
+      "master": "generated/lunch",
+      "ratio": "4:3",
+      "width": 1400,
+      "widths": [
+        160,
+        320,
+        480,
+        720,
+        1080,
+        1400
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A lunch tray of chicken with broccoli and white rice, with a cup of egg drop soup"
+    },
+    {
+      "name": "tower",
+      "master": "generated/tower",
+      "ratio": "1:2",
+      "width": 900,
+      "widths": [
+        160,
+        320,
+        480,
+        720
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Five closed white takeout pails stacked in a crooked tower, chopsticks on top",
+      "anchor": "bottom"
+    },
+    {
+      "name": "share",
+      "master": "generated/pail-lomein",
+      "ratio": "1200:630",
+      "width": 1200,
+      "widths": [],
+      "alt": "Roast pork lo mein lifted out of a white takeout pail against flat red"
+    }
+  ]
+}

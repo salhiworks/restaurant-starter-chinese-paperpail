@@ -1,0 +1,189 @@
+{
+  "photos/pail-general.png": [
+    240,
+    360,
+    540,
+    800,
+    1200,
+    1600
+  ],
+  "photos/pail-lomein.jpg": [
+    640,
+    960,
+    1440,
+    1920,
+    2688
+  ],
+  "photos/pail-lomein-tall.jpg": [
+    480,
+    720,
+    1080,
+    1440
+  ],
+  "photos/wok.jpg": [
+    480,
+    800,
+    1200,
+    1600,
+    2000
+  ],
+  "photos/egg-rolls.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/scallion-pancake.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/dumplings.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/sesame-noodles.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/boneless-ribs.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/wonton-soup.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/lo-mein.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/mei-fun.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/fried-rice.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/egg-foo-young.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/kung-pao.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/sweet-sour.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/sesame-chicken.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/beef-broccoli.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/shrimp-broccoli.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/string-beans.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/mapo-tofu.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/combo.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/lunch.png": [
+    160,
+    320,
+    480,
+    720,
+    1080,
+    1400
+  ],
+  "photos/tower.png": [
+    160,
+    320,
+    480,
+    720
+  ],
+  "photos/share.jpg": []
+}

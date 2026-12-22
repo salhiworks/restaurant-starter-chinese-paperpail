@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Paper Pail — Chinese takeout in Sunnyside, Queens</title>
+    <meta name="description" content="General Tso’s, lo mein, wonton soup and combination plates in Sunnyside, Queens. Order by name or by number, for pickup or delivery.">
+    <meta name="theme-color" content="#d3141b">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Paper Pail">
+    <meta property="og:title" content="Paper Pail — know your number?">
+    <meta property="og:description" content="Chinese takeout in Sunnyside, Queens. Pickup and delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Chopsticks lifting roast pork lo mein out of a white takeout pail against solid red">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The pail on the front of the menu is fetched before the page's code asks for it. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/pail-general.800w.avif" imagesrcset="/photos/pail-general.240w.avif 240w, /photos/pail-general.360w.avif 360w, /photos/pail-general.540w.avif 540w, /photos/pail-general.800w.avif 800w, /photos/pail-general.1200w.avif 1200w, /photos/pail-general.1600w.avif 1600w" imagesizes="(max-width: 699px) 92vw, (max-width: 1099px) 50vw, 40vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Paper Pail",
+        "servesCuisine": ["Chinese"],
+        "telephone": "+1-718-555-0147",
+        "email": "orders@paperpail.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "46-12 Paperbark Street",
+          "addressLocality": "Queens",
+          "addressRegion": "NY",
+          "postalCode": "11104",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

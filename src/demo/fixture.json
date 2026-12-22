@@ -1,0 +1,5894 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/New_York",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 94,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 25,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 85,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 4,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 94,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 26,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 72,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 24,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 27,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+        "name": "Appetizers",
+        "items": [
+          {
+            "id": "6052ea02-5539-44b3-8e25-aa249f77e968",
+            "name": "Pork egg roll",
+            "image": "photos/egg-rolls.png",
+            "price": 275,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.076Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Roast pork and cabbage, fried until it blisters.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "eb5f61ca-e5f3-45c7-9db0-b6c3f131a3ac",
+            "name": "Vegetable spring rolls",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.088Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Two, thin and crackly.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0ceb545c-0a41-448a-99eb-75b69b601aad",
+            "name": "Scallion pancake",
+            "image": "photos/scallion-pancake.png",
+            "price": 795,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.095Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Cut in six, with soy and scallion to dip.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3363fe16-4aba-4819-b025-676702042b6c",
+            "name": "Fried pork dumplings",
+            "image": "photos/dumplings.png",
+            "price": 1095,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.103Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Eight, browned on one side.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e9fcd55b-7d1e-4498-8fa4-b03138a146f1",
+            "name": "Steamed pork dumplings",
+            "image": null,
+            "price": 1095,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.109Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Eight, from the same tray.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c2bd5234-0948-46c8-9ac8-8604db788d6c",
+            "name": "Vegetable dumplings",
+            "image": null,
+            "price": 1050,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.115Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Eight, steamed or fried: write it in the note.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c94aec50-52cc-4c9e-8c60-b1ae9ed99830",
+            "name": "Cold sesame noodles",
+            "image": "photos/sesame-noodles.png",
+            "price": 895,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.122Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Sesame and peanut sauce, cucumber.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5426d39f-acf5-4585-9cba-6e2a6aac3cf4",
+            "name": "Crab rangoon",
+            "image": null,
+            "price": 895,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.128Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Six, crab stick and cream cheese.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8a594075-4ca3-4779-9f6c-8de0f550270a",
+            "name": "Fried wontons",
+            "image": null,
+            "price": 750,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.134Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Ten, with duck sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "62378ba9-730d-461b-b250-a845ddcb5d6b",
+            "name": "Boneless spare ribs",
+            "image": "photos/boneless-ribs.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [
+              {
+                "id": "13785592-42ab-489b-920f-fe5040f9f224",
+                "name": "Small",
+                "price": 1095,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "95a2fbe9-b159-469c-b6a2-654895bfe17b",
+                "name": "Large",
+                "price": 1795,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.140Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Sliced, sticky at the edges.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "08a4f069-f256-4525-bcc4-2b27ecae5d6f",
+            "name": "Barbecued spare ribs",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [
+              {
+                "id": "29ea8e36-41f4-4bb7-b431-37fbabf575f0",
+                "name": "Small",
+                "price": 1195,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0f1380de-0a66-48b3-ac26-7240802229b9",
+                "name": "Large",
+                "price": 2195,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.147Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "On the bone. Four, or eight.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d3515dcf-67d2-4903-a085-a71d40f1c3aa",
+            "name": "Fried chicken wings",
+            "image": null,
+            "price": 995,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.153Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Four whole wings.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2d520178-8c82-467a-92ac-e63063c731fb",
+            "name": "Shrimp toast",
+            "image": null,
+            "price": 850,
+            "visible": true,
+            "groupIds": [
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T05:45:43.763Z",
+            "categoryId": "f3f398dd-12d7-453a-bce6-e1eaf2ea7236",
+            "description": "Four, fried shrimp side down.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.071Z",
+        "description": ""
+      },
+      {
+        "id": "354400dc-78d2-4aaf-8983-3cfce4538af9",
+        "name": "Soup",
+        "items": [
+          {
+            "id": "825d2f37-2067-40d9-99ab-8dd8a3cf370b",
+            "name": "Wonton soup",
+            "image": "photos/wonton-soup.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "8d0414f5-9e53-4ef5-9a03-6924cf75edee",
+                "name": "Pint",
+                "price": 495,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "fcbce894-4a62-437c-b759-1ffdde3ec3d1",
+                "name": "Quart",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.171Z",
+            "categoryId": "354400dc-78d2-4aaf-8983-3cfce4538af9",
+            "description": "Pork wontons, roast pork, bok choy.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "60ab17d0-09ea-4e85-9f3d-5e9a522ea2ac",
+            "name": "Egg drop soup",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "9277e3d6-5273-4350-b8bb-4cc71db3f064",
+                "name": "Pint",
+                "price": 395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "85696e95-627d-4e89-b6c9-1fe3af09f1ca",
+                "name": "Quart",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.177Z",
+            "categoryId": "354400dc-78d2-4aaf-8983-3cfce4538af9",
+            "description": "Chicken broth, ribbons of egg.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d9459070-2f26-4c6a-b2fa-51312beeb89d",
+            "name": "Hot and sour soup",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "e41b921c-35fe-4788-ae77-8f0f244b9fad",
+                "name": "Pint",
+                "price": 495,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "9371c47b-646a-4746-acae-7100c714e805",
+                "name": "Quart",
+                "price": 895,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.183Z",
+            "categoryId": "354400dc-78d2-4aaf-8983-3cfce4538af9",
+            "description": "White pepper, vinegar, tofu, bamboo.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "67a84d61-efac-4cc5-b55c-64b915f62b8e",
+            "name": "Chicken noodle soup",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "018111bc-b115-4074-81f7-bf3578b3603f",
+                "name": "Pint",
+                "price": 495,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "574ee0cd-c91c-45c2-ba0e-a6657401f697",
+                "name": "Quart",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.189Z",
+            "categoryId": "354400dc-78d2-4aaf-8983-3cfce4538af9",
+            "description": "Egg noodles, sliced chicken.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "25242bf3-58f8-4f4a-bd98-639385e521ac",
+            "name": "Vegetable and tofu soup",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "650ca7b5-342b-44cf-9fcc-9bb52a047c2f",
+                "name": "Pint",
+                "price": 475,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "34c2ee20-6790-4c99-a064-e8acaf8cda84",
+                "name": "Quart",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.195Z",
+            "categoryId": "354400dc-78d2-4aaf-8983-3cfce4538af9",
+            "description": "Clear broth, bok choy, soft tofu.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b12d5752-ca20-43f1-b1f1-004495186ce6",
+            "name": "House special soup",
+            "image": null,
+            "price": 1195,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.200Z",
+            "categoryId": "354400dc-78d2-4aaf-8983-3cfce4538af9",
+            "description": "Shrimp, chicken, roast pork, wontons.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.166Z",
+        "description": ""
+      },
+      {
+        "id": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+        "name": "Lo mein & noodles",
+        "items": [
+          {
+            "id": "a8e7c264-bc17-47f7-b8aa-efc414e2f65a",
+            "name": "Vegetable lo mein",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "a1668d78-f675-4439-8427-4d693886cf49",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b433c83b-25d0-492f-910d-c8f99d82efdf",
+                "name": "Quart",
+                "price": 1295,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.210Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "Cabbage, carrot, mushrooms.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f7446c5e-75f6-4598-96c9-fc8b780834bd",
+            "name": "Roast pork lo mein",
+            "image": "photos/lo-mein.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "eac11b02-0184-4c30-916b-4029f91dfed4",
+                "name": "Pint",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "52eb6e1e-dc6a-4fb4-9138-5f7d59c56bd2",
+                "name": "Quart",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.216Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "The one in the picture.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b2741dc6-8c09-4011-b515-da99e29f3309",
+            "name": "Chicken lo mein",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "dcc8c0e0-8121-46e4-86b4-703694903262",
+                "name": "Pint",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0cdc63a8-e230-4315-8c0e-27f12c6d435e",
+                "name": "Quart",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.221Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "Sliced white meat.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "561a5c8a-6704-4ca6-b117-6daf2b2b4c7f",
+            "name": "Beef lo mein",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "0566997f-2262-4ce4-9460-44115810d6f7",
+                "name": "Pint",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "bbad49e8-3b07-46f4-8535-5dd95a49f2f6",
+                "name": "Quart",
+                "price": 1495,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.228Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "Flank steak, scallion.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "888aee60-f72b-459c-a163-6402eaa114a6",
+            "name": "Shrimp lo mein",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "11c57d2b-5f52-41e3-9907-b9a3d055ed0e",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "1a6cd6e3-5d9e-465b-8076-47bdc4418faf",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.235Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "Eight shrimp to the quart.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4546346a-2b58-446c-9ca3-b87924ce4fc9",
+            "name": "House special lo mein",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "e8fa6add-f105-4770-8787-559318b28eb7",
+                "name": "Pint",
+                "price": 1050,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "475e24fa-09c3-4fb9-83a2-709f84c0f1f8",
+                "name": "Quart",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.240Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "Shrimp, chicken, beef and roast pork.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1060015d-dd99-4a16-ad38-f3388f2e5b5a",
+            "name": "Beef chow fun",
+            "image": null,
+            "price": 1595,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.246Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "Wide rice noodles, bean sprouts, very high heat.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "39735575-37a6-4c2e-948c-e868ebb85a4f",
+            "name": "Singapore mei fun",
+            "image": "photos/mei-fun.png",
+            "price": 1595,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.251Z",
+            "categoryId": "4b75c114-7cdc-4a34-8868-efe9602232a4",
+            "description": "Thin rice noodles, curry, shrimp, roast pork.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.206Z",
+        "description": ""
+      },
+      {
+        "id": "4de0ec29-145f-4ead-8540-38513d6d4036",
+        "name": "Fried rice",
+        "items": [
+          {
+            "id": "1ffbcabd-2c31-474e-af87-99bd3a56e964",
+            "name": "Vegetable fried rice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "da216aab-ca84-49be-b873-76bd0873db81",
+                "name": "Pint",
+                "price": 795,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "856890b2-7cf2-4bbb-b53b-1bc1274d3131",
+                "name": "Quart",
+                "price": 1195,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.261Z",
+            "categoryId": "4de0ec29-145f-4ead-8540-38513d6d4036",
+            "description": "Egg, peas, carrot, scallion.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0ec6375d-7553-4372-943a-991ab7cf8ab0",
+            "name": "Roast pork fried rice",
+            "image": "photos/fried-rice.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "860e28ec-fd28-4491-8906-6c9eddd2063e",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "675b38ab-b9af-4ae5-accc-8a825333ec3a",
+                "name": "Quart",
+                "price": 1295,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.266Z",
+            "categoryId": "4de0ec29-145f-4ead-8540-38513d6d4036",
+            "description": "Egg, peas, bean sprouts.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "cd327ae6-87b7-459a-85ca-b966bca6285d",
+            "name": "Chicken fried rice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "38ff06e9-631c-4056-985d-00d9ce3982f8",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "231d069d-ba83-4723-b0bc-aab0494e1b36",
+                "name": "Quart",
+                "price": 1295,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.272Z",
+            "categoryId": "4de0ec29-145f-4ead-8540-38513d6d4036",
+            "description": "Egg, peas, bean sprouts.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "046a5f1c-9ff5-4f0c-94bd-b77587eff51c",
+            "name": "Beef fried rice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "1eeeb7c3-3c8e-4e15-964b-2e6044a41c02",
+                "name": "Pint",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ca8e9c8c-b25d-4ed8-a1e5-8c1a610a00ff",
+                "name": "Quart",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.278Z",
+            "categoryId": "4de0ec29-145f-4ead-8540-38513d6d4036",
+            "description": "Egg, onion, scallion.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9c843d37-e89f-4bb3-936a-d9464e98ea70",
+            "name": "Shrimp fried rice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "5a205b91-a3e7-4958-8904-2fc2c027df83",
+                "name": "Pint",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "317cb722-45d1-4dd1-b75e-b97b159ba679",
+                "name": "Quart",
+                "price": 1495,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.283Z",
+            "categoryId": "4de0ec29-145f-4ead-8540-38513d6d4036",
+            "description": "Egg, peas, scallion.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "fc43004e-fb26-4f89-8cf5-6d080cf659ad",
+            "name": "House special fried rice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "cb0081dd-0027-459a-8204-dfc97da0a44d",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "a702b7f9-896c-41c3-b712-b5320c97457b",
+                "name": "Quart",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.288Z",
+            "categoryId": "4de0ec29-145f-4ead-8540-38513d6d4036",
+            "description": "Shrimp, chicken, beef and roast pork.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7a859452-6021-4b39-be5e-ce0d9efbb205",
+            "name": "Yangzhou fried rice",
+            "image": null,
+            "price": 1595,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.293Z",
+            "categoryId": "4de0ec29-145f-4ead-8540-38513d6d4036",
+            "description": "White, not brown: shrimp, roast pork, egg.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.257Z",
+        "description": ""
+      },
+      {
+        "id": "3bf9bafb-2451-4fac-bc4b-dbedb2ec91c9",
+        "name": "Egg foo young",
+        "items": [
+          {
+            "id": "a0f5856e-c619-446a-973c-5417ef70a68a",
+            "name": "Vegetable egg foo young",
+            "image": null,
+            "price": 1395,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.301Z",
+            "categoryId": "3bf9bafb-2451-4fac-bc4b-dbedb2ec91c9",
+            "description": "Bean sprouts, onion, mushrooms.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d0ae0312-be1a-45dd-a7bb-7ed504b6cbb4",
+            "name": "Roast pork egg foo young",
+            "image": "photos/egg-foo-young.png",
+            "price": 1450,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.306Z",
+            "categoryId": "3bf9bafb-2451-4fac-bc4b-dbedb2ec91c9",
+            "description": "Bean sprouts, onion, roast pork.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "da9a4c72-e816-48e5-9c7e-1c63d9720bb9",
+            "name": "Chicken egg foo young",
+            "image": null,
+            "price": 1450,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.311Z",
+            "categoryId": "3bf9bafb-2451-4fac-bc4b-dbedb2ec91c9",
+            "description": "Bean sprouts, onion, chicken.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "111776f5-540d-42db-9ee5-79e9249f198a",
+            "name": "Shrimp egg foo young",
+            "image": null,
+            "price": 1595,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.316Z",
+            "categoryId": "3bf9bafb-2451-4fac-bc4b-dbedb2ec91c9",
+            "description": "Bean sprouts, onion, shrimp.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.297Z",
+        "description": "Three patties, brown gravy, white rice."
+      },
+      {
+        "id": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+        "name": "Chicken",
+        "items": [
+          {
+            "id": "aad6ce56-f101-49f6-bf81-67780f789fdb",
+            "name": "Chicken with broccoli",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "2c928968-4da0-4644-95d5-b5bb2ccb9fab",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "66dad9b9-b0d0-4416-8d8f-b73576ee5bfa",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.326Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "Brown sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "147e8ad5-c0fa-4215-a7bb-663162686909",
+            "name": "Chicken with mixed vegetables",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "182e3c5a-f2ad-4f8b-8fcf-1c1065ea94fb",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "23ed973a-335e-4b9c-8806-b8ed5971557a",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.332Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "White sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6cfc2faf-a4f8-46bb-aa70-9b77ff59b45f",
+            "name": "Chicken with garlic sauce",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "134752f3-e562-402c-af83-21fded6f5b31",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "a6234e28-af41-4247-8426-dcf587c3be0a",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.338Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "Wood ear, water chestnut.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "62934213-f83e-426a-bf30-f0d63c546f65",
+            "name": "Chicken with cashew nuts",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "95a2cc77-34f7-49f7-a251-ec08bbf50def",
+                "name": "Pint",
+                "price": 1050,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "2797c70b-cbd4-4f1b-9c70-a30b2e3c38ae",
+                "name": "Quart",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.344Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "Diced, with celery.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0d07825e-8d99-4eea-be8e-d2aac0960850",
+            "name": "Kung pao chicken",
+            "image": "photos/kung-pao.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "40b93cc2-f94c-42a1-ae28-f21b63586538",
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "96d66eae-0bbd-4dc0-9da5-6c3332936acd",
+                "name": "Pint",
+                "price": 1050,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ff122fdb-9d60-415e-b99f-156006a82187",
+                "name": "Quart",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.351Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "Peanuts, celery, dried chiles.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a6c98696-44f4-43c0-9059-430af221baf1",
+            "name": "Moo goo gai pan",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "cdb3c8b5-a0a1-4ec2-9174-b5c2f24fdb35",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "a289867b-e90f-4c20-b553-59c43e081781",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.357Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "Mushrooms, snow peas, white sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e29956f0-3ca7-43ce-9e2a-0a143592580f",
+            "name": "Curry chicken",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "7d27d3bc-09ad-4cc9-a1c9-5eae8279df5f",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e76d552a-e2a6-45db-a263-16905856286a",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.362Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "Onion and pepper, yellow curry.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "29bcbaa0-7825-4d43-953c-4ea693fb6b5a",
+            "name": "Sweet and sour chicken",
+            "image": "photos/sweet-sour.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "daf37e7f-c45c-4c93-8653-9d4afa748d1c",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "de1759af-1b85-4365-8661-d0fc513fca33",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.369Z",
+            "categoryId": "c3eddb8d-6fc1-4fe5-9056-b0ee1039b3a8",
+            "description": "Pineapple, pepper, the red sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.322Z",
+        "description": "With white rice, unless you say otherwise."
+      },
+      {
+        "id": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+        "name": "Chef’s specials",
+        "items": [
+          {
+            "id": "1297d5de-6e07-4160-a928-5d0e23b006f4",
+            "name": "General Tso’s chicken",
+            "image": "photos/pail-general.png",
+            "price": 1795,
+            "visible": true,
+            "groupIds": [
+              "40b93cc2-f94c-42a1-ae28-f21b63586538",
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.379Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Crisp dark meat, dried chiles, broccoli.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "64f6ebca-84b5-433a-a122-11cdfedfc250",
+            "name": "Sesame chicken",
+            "image": "photos/sesame-chicken.png",
+            "price": 1795,
+            "visible": true,
+            "groupIds": [
+              "40b93cc2-f94c-42a1-ae28-f21b63586538",
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.384Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Sweet, sticky, no chiles.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "16daaca0-ed6c-4ec6-949b-bf12bf930075",
+            "name": "Orange chicken",
+            "image": null,
+            "price": 1795,
+            "visible": true,
+            "groupIds": [
+              "40b93cc2-f94c-42a1-ae28-f21b63586538",
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.390Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Dried tangerine peel, chiles.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "732d843c-5529-4599-ae03-a90e1f146c0e",
+            "name": "Orange beef",
+            "image": null,
+            "price": 1995,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.395Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Crisp flank steak, tangerine peel.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8939efbf-74a5-41ef-81cf-bba7466d6a5f",
+            "name": "Honey walnut shrimp",
+            "image": null,
+            "price": 2095,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.400Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Candied walnuts, a light mayonnaise.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ba618535-28a7-4d82-a773-7f861038288b",
+            "name": "Salt and pepper squid",
+            "image": null,
+            "price": 1995,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.406Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Dry-fried with garlic and jalapeño.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "93bc4734-3490-46c2-8b46-12370e4b51a3",
+            "name": "Happy family",
+            "image": null,
+            "price": 2095,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.411Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Shrimp, scallops, chicken, beef, roast pork.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5a292cf9-e4f7-47f5-8c7b-b103d69ced0c",
+            "name": "Triple delight",
+            "image": null,
+            "price": 1895,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.416Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Shrimp, chicken and beef in brown sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "002f6264-4f0d-4c4f-a833-656183e3cbb0",
+            "name": "Lake Tung Ting shrimp",
+            "image": null,
+            "price": 1995,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.421Z",
+            "categoryId": "01227cbb-1f14-412b-9ef3-2d8c028402e1",
+            "description": "Jumbo shrimp, egg-white sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.374Z",
+        "description": "One size. It feeds two, or one twice."
+      },
+      {
+        "id": "a9ba488a-445f-490b-9ce2-26bd77bd761b",
+        "name": "Beef",
+        "items": [
+          {
+            "id": "ceadf1f2-811d-4f90-a0fb-ec8aae5da37f",
+            "name": "Beef with broccoli",
+            "image": "photos/beef-broccoli.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "1a4d7367-c7a5-4fd5-a483-76a91068e9a7",
+                "name": "Pint",
+                "price": 1095,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "90544644-f46d-4a8c-8932-5295517d85a0",
+                "name": "Quart",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.431Z",
+            "categoryId": "a9ba488a-445f-490b-9ce2-26bd77bd761b",
+            "description": "Brown sauce, plenty of it.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "dc7af45b-c9ae-4f47-837c-966f223444eb",
+            "name": "Pepper steak with onion",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "02f56ceb-55b9-49d2-ad66-d474467a755e",
+                "name": "Pint",
+                "price": 1095,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f60841f8-7874-448c-b35d-3c4eaaa20495",
+                "name": "Quart",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.436Z",
+            "categoryId": "a9ba488a-445f-490b-9ce2-26bd77bd761b",
+            "description": "Green pepper, black pepper.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "cc09807f-2c2d-4e1c-b46e-453e4430685c",
+            "name": "Mongolian beef",
+            "image": null,
+            "price": 1850,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.443Z",
+            "categoryId": "a9ba488a-445f-490b-9ce2-26bd77bd761b",
+            "description": "Scallions, crisp noodles under it.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e062dd65-9135-42aa-8279-d0febc403b5d",
+            "name": "Beef with garlic sauce",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "9a4a89a9-9e5f-4ab5-8a8a-d5fabe7fa3fc",
+                "name": "Pint",
+                "price": 1095,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "224c7734-a940-45a1-8548-959022891846",
+                "name": "Quart",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.451Z",
+            "categoryId": "a9ba488a-445f-490b-9ce2-26bd77bd761b",
+            "description": "Wood ear, water chestnut.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "404f38ed-94f2-4f6f-9c5f-ee9dfc2bb0a2",
+            "name": "Hunan beef",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "31b4f00c-15df-4b69-a5bd-6f8c79394bc8",
+                "name": "Pint",
+                "price": 1095,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "dc728272-0f80-47fa-abd7-9f46d48c3fca",
+                "name": "Quart",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.459Z",
+            "categoryId": "a9ba488a-445f-490b-9ce2-26bd77bd761b",
+            "description": "Broccoli, snow peas, black beans.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.427Z",
+        "description": "Flank steak, sliced across the grain."
+      },
+      {
+        "id": "09b0406b-4355-4106-be8e-132e745c2177",
+        "name": "Shrimp",
+        "items": [
+          {
+            "id": "15164078-0f58-4292-b5b2-672e4413544f",
+            "name": "Shrimp with broccoli",
+            "image": "photos/shrimp-broccoli.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "a379c708-8dd3-4acc-9bf4-714e592dd6f3",
+                "name": "Pint",
+                "price": 1150,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "baf8f353-c8b0-4ae1-b5db-bdc3076c691b",
+                "name": "Quart",
+                "price": 1850,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.471Z",
+            "categoryId": "09b0406b-4355-4106-be8e-132e745c2177",
+            "description": "White garlic sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f750cbd9-be56-4ef9-a742-d68d14efce6a",
+            "name": "Shrimp with lobster sauce",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "11ca6d9e-f678-4dc8-a226-b2585f8bb079",
+                "name": "Pint",
+                "price": 1150,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0eb06666-7a50-4e54-8edb-92169dcd6aa5",
+                "name": "Quart",
+                "price": 1850,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.477Z",
+            "categoryId": "09b0406b-4355-4106-be8e-132e745c2177",
+            "description": "Egg and minced pork. There is no lobster in it.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5c9d745a-d767-4d8a-9a96-23268fcbc191",
+            "name": "Shrimp with garlic sauce",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "7fc802a2-95e2-4141-83dd-ad80557c1cfb",
+                "name": "Pint",
+                "price": 1150,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "afcf75cc-3404-46f6-8aa9-602295aa8460",
+                "name": "Quart",
+                "price": 1850,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.484Z",
+            "categoryId": "09b0406b-4355-4106-be8e-132e745c2177",
+            "description": "Wood ear, water chestnut.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "fa09b46d-010b-4c82-a7ba-f0b53f0bc2a7",
+            "name": "Kung pao shrimp",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "6e50726e-c7ad-46e1-a86d-3b9c0e6a956a",
+                "name": "Pint",
+                "price": 1150,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "5686122a-e068-4943-a850-9e022815a7f3",
+                "name": "Quart",
+                "price": 1850,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.490Z",
+            "categoryId": "09b0406b-4355-4106-be8e-132e745c2177",
+            "description": "Peanuts, celery, dried chiles.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9bb87d34-b819-4602-b981-b3e0fabcb9a6",
+            "name": "Szechuan shrimp",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "dd5b2228-0d1d-424a-99f8-8564253b1432",
+                "name": "Pint",
+                "price": 1150,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "28882fec-18d1-4b48-bbc6-a645d4cd46a1",
+                "name": "Quart",
+                "price": 1850,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.496Z",
+            "categoryId": "09b0406b-4355-4106-be8e-132e745c2177",
+            "description": "Chili bean sauce, pepper, onion.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.465Z",
+        "description": ""
+      },
+      {
+        "id": "0dde3221-3598-4f67-aa58-6800bf45d42e",
+        "name": "Pork",
+        "items": [
+          {
+            "id": "b2765374-fc53-4007-93f5-798652462c23",
+            "name": "Roast pork with broccoli",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "ae05bf4d-2ba5-400f-b808-8d925640b8aa",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "2d0b4953-1ca5-4fd3-9a58-24e69cd938cc",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.505Z",
+            "categoryId": "0dde3221-3598-4f67-aa58-6800bf45d42e",
+            "description": "Brown sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ad9c4cda-014b-449e-a172-de4a4f1d2f88",
+            "name": "Shredded pork with garlic sauce",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "157be98a-9b75-4844-b62a-4ab460130e4e",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "fa3b5e8d-26be-4484-9831-399040338583",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.511Z",
+            "categoryId": "0dde3221-3598-4f67-aa58-6800bf45d42e",
+            "description": "Wood ear, bamboo.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "22a19ea6-2533-4793-9c6d-87afe4efcfea",
+            "name": "Twice-cooked pork",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "92c925f3-9f00-4b45-bb91-ccfbcae026f4",
+                "name": "Pint",
+                "price": 1050,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "1d729eef-a45c-45a2-9c02-ac15cf83b4fd",
+                "name": "Quart",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.518Z",
+            "categoryId": "0dde3221-3598-4f67-aa58-6800bf45d42e",
+            "description": "Pork belly, cabbage, chili bean sauce.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "529ac49f-cd83-4429-a590-a24c3c0f5c0b",
+            "name": "Moo shu pork",
+            "image": null,
+            "price": 1650,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.524Z",
+            "categoryId": "0dde3221-3598-4f67-aa58-6800bf45d42e",
+            "description": "Four pancakes and hoisin.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b8c79b18-1c92-4c53-8e26-5942d4646fab",
+            "name": "Sweet and sour pork",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "88e0d83d-eef4-4f00-a158-9498deebbc6c",
+                "name": "Pint",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "74be5ee9-ad13-4944-bba4-8dbc02792699",
+                "name": "Quart",
+                "price": 1595,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.530Z",
+            "categoryId": "0dde3221-3598-4f67-aa58-6800bf45d42e",
+            "description": "Pineapple, pepper, the red sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.501Z",
+        "description": ""
+      },
+      {
+        "id": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+        "name": "Vegetables & tofu",
+        "items": [
+          {
+            "id": "bc599c03-b8c6-4b0b-b6f2-2b6ae0807a4e",
+            "name": "Broccoli with garlic sauce",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "0c2f1885-a762-4e4e-b30b-a5d39f19003a",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "9dc3dc1e-1052-46d9-ba33-48e412a41683",
+                "name": "Quart",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.539Z",
+            "categoryId": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+            "description": "Hot, a little sweet.",
+            "dietaryTags": [
+              "vegetarian",
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5151c624-f93d-4c6b-97b0-5867cbfb8c73",
+            "name": "Eggplant with garlic sauce",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "161e85fc-890e-4f72-8019-57b4d238b5ed",
+                "name": "Pint",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "035a3bb6-5c92-488c-a256-b87d58b3c644",
+                "name": "Quart",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.545Z",
+            "categoryId": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+            "description": "Fried first, so it is silk inside.",
+            "dietaryTags": [
+              "vegetarian",
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "abf3d06c-30dc-447c-8bb4-0a048d22f2a1",
+            "name": "Dry-sautéed string beans",
+            "image": "photos/string-beans.png",
+            "price": 1495,
+            "visible": true,
+            "groupIds": [
+              "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.550Z",
+            "categoryId": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+            "description": "Blistered, garlic, dried chiles.",
+            "dietaryTags": [
+              "vegetarian",
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "89306f4d-0ec4-42c5-9cc8-96bcf4b092f4",
+            "name": "Mapo tofu",
+            "image": "photos/mapo-tofu.png",
+            "price": 1495,
+            "visible": true,
+            "groupIds": [
+              "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+              "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.555Z",
+            "categoryId": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+            "description": "Minced pork, chili bean sauce.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "935f55ca-a8d7-486b-84bc-22d012b38b7c",
+            "name": "Home-style tofu",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "1155fafb-a19b-4b31-8c1f-cf2b2391b45e",
+                "name": "Pint",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e8c6004e-4464-4634-92b6-6583db0092fa",
+                "name": "Quart",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.559Z",
+            "categoryId": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+            "description": "Fried tofu, mushrooms, snow peas.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "201adc2f-e86b-44da-ae3c-e05d6a6cda74",
+            "name": "Buddha’s delight",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "d94263a1-0177-40d6-97db-dd9aa7ad237e",
+                "name": "Pint",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "a1d94169-8aa6-4028-8424-3ee5b9cb3bfc",
+                "name": "Quart",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.564Z",
+            "categoryId": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+            "description": "Everything green, tofu, glass noodles.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0ca7f3e6-836e-499c-94b5-2f4175fb1cdc",
+            "name": "Bok choy with garlic",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+              "c0289977-e6fe-46f1-b88e-106cc0c58296"
+            ],
+            "variants": [
+              {
+                "id": "846f63af-1574-4eb6-a586-aea343c08070",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "40d02124-3bf4-497f-bb08-889b518b8587",
+                "name": "Quart",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.570Z",
+            "categoryId": "eca923d2-c751-4aec-8e50-2d82aa90c316",
+            "description": "Plain, quick, bright.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.536Z",
+        "description": ""
+      },
+      {
+        "id": "fa3bdabe-033b-456e-a862-499575911744",
+        "name": "Combination plates",
+        "items": [
+          {
+            "id": "7ab050fa-a927-4224-ad21-691e8bddb67f",
+            "name": "General Tso’s chicken plate",
+            "image": "photos/combo.png",
+            "price": 1550,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.578Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5545e999-be63-4e23-8a56-ec3b1312c764",
+            "name": "Sesame chicken plate",
+            "image": null,
+            "price": 1550,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.584Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "73d77364-56e1-4239-8c24-4031b737fd70",
+            "name": "Sweet and sour chicken plate",
+            "image": null,
+            "price": 1395,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.588Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7a4330dc-6d84-4ad4-94fd-df46595a8e45",
+            "name": "Chicken with broccoli plate",
+            "image": null,
+            "price": 1450,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.593Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6137f04f-9076-4e9e-9150-d0e4f8d8d26e",
+            "name": "Chicken wing plate",
+            "image": null,
+            "price": 1395,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.598Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "017634ee-334c-4b25-a036-8761f6da4d6c",
+            "name": "Boneless spare rib plate",
+            "image": null,
+            "price": 1550,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.603Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4254b4cc-2f13-4640-a491-b3ef95c5ba24",
+            "name": "Beef with broccoli plate",
+            "image": null,
+            "price": 1550,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.608Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3ff706bb-4916-461d-a5f5-17934b274dca",
+            "name": "Pepper steak plate",
+            "image": null,
+            "price": 1550,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.613Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b149a6e2-f457-43cc-a761-93dc572465cd",
+            "name": "Roast pork lo mein plate",
+            "image": null,
+            "price": 1395,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.618Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "42b619b6-ff66-48da-b550-59c55693ca6f",
+            "name": "Shrimp with garlic sauce plate",
+            "image": null,
+            "price": 1595,
+            "visible": true,
+            "groupIds": [
+              "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+              "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+              "b734f490-ffd7-48c0-a0d2-42c1a94e0838"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.623Z",
+            "categoryId": "fa3bdabe-033b-456e-a862-499575911744",
+            "description": "",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.575Z",
+        "description": "With roast pork fried rice and an egg roll."
+      },
+      {
+        "id": "1d7ee398-1815-4529-97ac-7739aee001db",
+        "name": "Lunch specials",
+        "items": [
+          {
+            "id": "3adb42b6-c966-444a-a28a-6bc037b82855",
+            "name": "Chicken with broccoli lunch",
+            "image": "photos/lunch.png",
+            "price": 1095,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.634Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d4858173-99ca-4937-ae55-92e90d146d3c",
+            "name": "General Tso’s chicken lunch",
+            "image": null,
+            "price": 1195,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.639Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "741772d1-34cb-480d-83fd-ea2ea67a680b",
+            "name": "Sesame chicken lunch",
+            "image": null,
+            "price": 1195,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.645Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "24e04aa0-001f-49ae-ace6-2c15140f5d2c",
+            "name": "Kung pao chicken lunch",
+            "image": null,
+            "price": 1095,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.650Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "154a26ef-2e34-451b-ae4b-6501f79ecde1",
+            "name": "Pepper steak lunch",
+            "image": null,
+            "price": 1150,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.655Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d292ecf0-a459-4345-9111-782dcfc01e70",
+            "name": "Shrimp with lobster sauce lunch",
+            "image": null,
+            "price": 1195,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.662Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "29d876f0-b329-46fb-85f9-8c87e9a4a635",
+            "name": "Mapo tofu lunch",
+            "image": null,
+            "price": 1050,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.667Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2a027db1-dd4e-4e7f-bad0-e89738807303",
+            "name": "Buddha’s delight lunch",
+            "image": null,
+            "price": 1050,
+            "visible": true,
+            "groupIds": [
+              "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+              "0a6ff444-9864-4b90-839b-34010dc482cc"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.673Z",
+            "categoryId": "1d7ee398-1815-4529-97ac-7739aee001db",
+            "description": "",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [
+          {
+            "end": "15:30",
+            "start": "11:00",
+            "weekday": 1
+          },
+          {
+            "end": "15:30",
+            "start": "11:00",
+            "weekday": 2
+          },
+          {
+            "end": "15:30",
+            "start": "11:00",
+            "weekday": 3
+          },
+          {
+            "end": "15:30",
+            "start": "11:00",
+            "weekday": 4
+          },
+          {
+            "end": "15:30",
+            "start": "11:00",
+            "weekday": 5
+          },
+          {
+            "end": "15:30",
+            "start": "11:00",
+            "weekday": 6
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.628Z",
+        "description": "With rice, and soup or a soda."
+      },
+      {
+        "id": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+        "name": "Sides & sodas",
+        "items": [
+          {
+            "id": "d685c395-74af-4af5-848e-039a964a2ac5",
+            "name": "White rice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "04f134f5-cf04-44ca-bddb-b9bc2273edf8",
+                "name": "Pint",
+                "price": 250,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8209c357-723b-4b80-84c2-1746c29f6044",
+                "name": "Quart",
+                "price": 395,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.682Z",
+            "categoryId": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b7ca545d-94aa-45d9-9c3f-3f92870fd11b",
+            "name": "Brown rice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "a6efb087-3d46-4a3e-8c21-48af5a414085",
+                "name": "Pint",
+                "price": 300,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f8b06922-a3bf-47ac-9d18-e6c56978c2b7",
+                "name": "Quart",
+                "price": 475,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.686Z",
+            "categoryId": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b5f39f3e-6cfe-49ea-96d4-7225323df88f",
+            "name": "Crispy noodles",
+            "image": null,
+            "price": 150,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.691Z",
+            "categoryId": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "aa52532c-82d0-4f81-982d-5909018c0738",
+            "name": "Duck sauce, half pint",
+            "image": null,
+            "price": 250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.696Z",
+            "categoryId": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9c4e7b54-b074-455d-95c4-96d746bd8ef5",
+            "name": "Can of soda",
+            "image": null,
+            "price": 200,
+            "visible": true,
+            "groupIds": [
+              "a06b4c44-a8c6-4835-b8af-165c74de1cfa"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.700Z",
+            "categoryId": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "eeecaeef-0e73-4149-a168-6e31e395d0d6",
+            "name": "Iced tea with lemon",
+            "image": null,
+            "price": 325,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.707Z",
+            "categoryId": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "02d490c2-1b54-4526-a4a4-28cd96133277",
+            "name": "Bottled water",
+            "image": null,
+            "price": 175,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:45:43.713Z",
+            "categoryId": "a3dd3c3e-a07f-4af4-a01f-e7a67f751b18",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 20,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:45:43.678Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 13,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 7,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 26,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-23T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "d1d1aae3-1dd9-4b58-9499-9f5af67e12bb",
+        "max": 1,
+        "min": 1,
+        "name": "How hot",
+        "usedBy": 19,
+        "options": [
+          {
+            "id": "ffcbb3e5-898c-46bd-b28d-373410f46244",
+            "name": "Not hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "917b258c-2afb-4f9d-949e-6abc357b735e",
+            "name": "Regular",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e49b5caf-f001-499f-bcaf-743ea5e98171",
+            "name": "Extra hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.027Z",
+        "description": ""
+      },
+      {
+        "id": "b734f490-ffd7-48c0-a0d2-42c1a94e0838",
+        "max": 5,
+        "min": 0,
+        "name": "In the bag",
+        "usedBy": 23,
+        "options": [
+          {
+            "id": "a1a2b39e-0d53-4720-8e1a-dfbc6b05beac",
+            "name": "Duck sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7197eecb-0934-40d1-a457-469bc3fcae56",
+            "name": "Hot mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4d1ef446-cbbd-4865-b28b-12cfcc6a39a8",
+            "name": "Soy sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c3a718c0-ef8f-4f3e-8c52-4ce5de8922d8",
+            "name": "Chili oil",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ffaaec8f-65c0-4cf9-a1d2-df7de25aa2d0",
+            "name": "Extra duck sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.041Z",
+        "description": "Tell us, or we guess."
+      },
+      {
+        "id": "40b93cc2-f94c-42a1-ae28-f21b63586538",
+        "max": 1,
+        "min": 1,
+        "name": "Made with",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "d51771cc-0bc4-460d-989a-36c6aa88dc32",
+            "name": "Chicken",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "83d5ecf5-73b4-4def-ab99-118946001ffe",
+            "name": "Tofu",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ec57d251-7ae3-4786-9839-14eb08218b08",
+            "name": "Shrimp",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 400,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.031Z",
+        "description": ""
+      },
+      {
+        "id": "b8dcd5c2-dce6-4397-81e9-86f89102f0ae",
+        "max": 1,
+        "min": 1,
+        "name": "Rice",
+        "usedBy": 36,
+        "options": [
+          {
+            "id": "58c4da87-4767-42f0-b110-f3f046700778",
+            "name": "White rice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "de5528ba-52d9-435b-be36-283d006fcf7d",
+            "name": "Brown rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cdc81612-a2ea-417c-affc-a6e5beaa440b",
+            "name": "Roast pork fried rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "50580295-3aa2-4461-b96b-7a894d31c141",
+            "name": "Vegetable fried rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6b85eee9-c578-4772-94cf-893fd5ab964c",
+            "name": "No rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.013Z",
+        "description": ""
+      },
+      {
+        "id": "a8f3ac4e-2162-4f28-8b5d-6d3d7a0506aa",
+        "max": 1,
+        "min": 1,
+        "name": "Rice at lunch",
+        "usedBy": 8,
+        "options": [
+          {
+            "id": "5d4380b5-a0ce-45ce-90b5-fc2b36489f8c",
+            "name": "White rice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d7799d94-5eb9-4478-9f63-12f0c0e773de",
+            "name": "Brown rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0aec5afd-2455-418c-b6e0-806c2330c624",
+            "name": "Roast pork fried rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.056Z",
+        "description": ""
+      },
+      {
+        "id": "57831a91-7ebf-496d-8cd2-17b1c420ce99",
+        "max": 1,
+        "min": 1,
+        "name": "Rice on the plate",
+        "usedBy": 10,
+        "options": [
+          {
+            "id": "64d42220-e3d8-4d66-9e0d-2df507da7d90",
+            "name": "Roast pork fried rice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "393732fd-bf83-4ac8-8ec6-73d8094948ba",
+            "name": "Vegetable fried rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "96090d6f-fd5a-4f00-9f7f-9540f3e5ac65",
+            "name": "White rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "374dce88-2d9e-4c06-bb5e-a6e907484ff6",
+            "name": "Brown rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.046Z",
+        "description": ""
+      },
+      {
+        "id": "1393a5ff-730a-4687-a459-ac534fbf3ce5",
+        "max": 1,
+        "min": 1,
+        "name": "Rice with it",
+        "usedBy": 7,
+        "options": [
+          {
+            "id": "9a91e563-703c-48da-8198-a4062482c983",
+            "name": "White rice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c3ecfa23-6a5c-485b-95ac-86e4bbe79b2e",
+            "name": "Brown rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ad5bd231-f898-42f2-ac4b-91c19b167f02",
+            "name": "Vegetable fried rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4336d066-262a-4ca7-b56b-546fa63a5c53",
+            "name": "No rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.022Z",
+        "description": ""
+      },
+      {
+        "id": "c0289977-e6fe-46f1-b88e-106cc0c58296",
+        "max": 2,
+        "min": 0,
+        "name": "Sauce",
+        "usedBy": 39,
+        "options": [
+          {
+            "id": "a862e43a-bbb2-4c0a-b83d-bc864477b33f",
+            "name": "On the side",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2acfc89b-d280-4f63-be96-d221c6b757dd",
+            "name": "Extra sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.036Z",
+        "description": ""
+      },
+      {
+        "id": "0a6ff444-9864-4b90-839b-34010dc482cc",
+        "max": 1,
+        "min": 1,
+        "name": "Soup or soda",
+        "usedBy": 8,
+        "options": [
+          {
+            "id": "7dec40e2-8851-43b9-9be6-278a1252e944",
+            "name": "Wonton soup",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e24d58f9-1e97-4f35-8cb9-bd181bc8414e",
+            "name": "Egg drop soup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d428b87f-7284-448c-87ee-5ff7b1203da3",
+            "name": "Hot and sour soup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f37890ce-1302-4e3a-9f19-48ed75a96739",
+            "name": "Can of soda",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.060Z",
+        "description": ""
+      },
+      {
+        "id": "a06b4c44-a8c6-4835-b8af-165c74de1cfa",
+        "max": 1,
+        "min": 1,
+        "name": "Which one",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "d4082113-573d-4cf6-be5b-b06fff026fa7",
+            "name": "Cola",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "709df8f4-b567-483f-8dab-c32882a32467",
+            "name": "Diet cola",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7688f5af-5d40-45f0-98f9-695ff46052b5",
+            "name": "Ginger ale",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "781c2f8e-4a94-40ff-9768-aaf442fba149",
+            "name": "Lemon-lime",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e81ea126-e96f-4c6e-9ef2-c87867b3e815",
+            "name": "Orange",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "57a3a42a-75d0-4ff9-9ea8-da8ead6efc44",
+            "name": "Seltzer",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.065Z",
+        "description": ""
+      },
+      {
+        "id": "8a187933-a3ee-4c86-94ef-2f4ff1d19481",
+        "max": 1,
+        "min": 1,
+        "name": "With",
+        "usedBy": 10,
+        "options": [
+          {
+            "id": "e59f1254-fb0c-45e0-9176-8d9d0563c52c",
+            "name": "Pork egg roll",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1d033e43-c822-4fd6-bb37-442e43ac834c",
+            "name": "Vegetable spring roll",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1f3d8dca-6eb1-4d1d-9b1e-a52e0de7086e",
+            "name": "Can of soda",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:43.051Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Paper Pail",
+    "phone": "+17185550147",
+    "email": "orders@paperpail.example",
+    "addressLine1": "46-12 Paperbark Street",
+    "addressLine2": null,
+    "locality": "Queens",
+    "region": "NY",
+    "postcode": "11104",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/New_York",
+    "taxMode": "exclusive",
+    "taxRatePpm": 88750,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 15,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 35,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:00",
+          "closes": "22:30",
+          "weekday": 1
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:30",
+          "weekday": 2
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:30",
+          "weekday": 3
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:30",
+          "weekday": 4
+        },
+        {
+          "opens": "11:00",
+          "closes": "23:30",
+          "weekday": 5
+        },
+        {
+          "opens": "11:00",
+          "closes": "23:30",
+          "weekday": 6
+        },
+        {
+          "opens": "12:00",
+          "closes": "22:30",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "ccd3eb7c-7561-4242-8a14-41d2f07ed608",
+        "fee": 199,
+        "name": "Sunnyside & Woodside",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T05:45:42.978Z"
+      },
+      {
+        "id": "a15790c1-ecb7-47ae-842b-de50b88e1e42",
+        "fee": 299,
+        "name": "Jackson Heights & Elmhurst",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "11372"
+          },
+          {
+            "match": "exact",
+            "postcode": "11373"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:42.986Z"
+      },
+      {
+        "id": "b30fccc0-5791-4249-b10d-e30c151733e7",
+        "fee": 399,
+        "name": "Long Island City & Astoria",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "11101"
+          },
+          {
+            "match": "exact",
+            "postcode": "11103"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:42.992Z"
+      },
+      {
+        "id": "f17e3802-6580-4d6c-8be6-abe63aa63343",
+        "fee": 499,
+        "name": "Maspeth",
+        "active": false,
+        "minimum": 3500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "11378"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:45:42.997Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

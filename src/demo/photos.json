@@ -1,0 +1,25 @@
+{
+  "$comment": "Which picture each dish gets in the demo, by the dish's name. A real restaurant uploads its own in the dashboard.",
+  "items": {
+    "Pork egg roll": "photos/egg-rolls.png",
+    "Scallion pancake": "photos/scallion-pancake.png",
+    "Fried pork dumplings": "photos/dumplings.png",
+    "Cold sesame noodles": "photos/sesame-noodles.png",
+    "Boneless spare ribs": "photos/boneless-ribs.png",
+    "Wonton soup": "photos/wonton-soup.png",
+    "Roast pork lo mein": "photos/lo-mein.png",
+    "Singapore mei fun": "photos/mei-fun.png",
+    "Roast pork fried rice": "photos/fried-rice.png",
+    "Roast pork egg foo young": "photos/egg-foo-young.png",
+    "Kung pao chicken": "photos/kung-pao.png",
+    "Sweet and sour chicken": "photos/sweet-sour.png",
+    "General Tso’s chicken": "photos/pail-general.png",
+    "Sesame chicken": "photos/sesame-chicken.png",
+    "Beef with broccoli": "photos/beef-broccoli.png",
+    "Shrimp with broccoli": "photos/shrimp-broccoli.png",
+    "Dry-sautéed string beans": "photos/string-beans.png",
+    "Mapo tofu": "photos/mapo-tofu.png",
+    "General Tso’s chicken plate": "photos/combo.png",
+    "Chicken with broccoli lunch": "photos/lunch.png"
+  }
+}
