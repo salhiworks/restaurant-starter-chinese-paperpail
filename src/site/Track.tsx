@@ -7,7 +7,7 @@ import { useContent } from '../lib/content';
 import { client, demo, isSimulated } from '../lib/engine';
 import { money, phone, timeIn } from '../lib/format';
 import { byName, count } from '../lib/numbers';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { menu, myOrders } from '../lib/store';
 import { SlipLines } from './Checkout';
 import { MenuLink, Pic } from './ui';
@@ -35,7 +35,8 @@ const deviceTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
 function useTz() { const { ordering, menu: m } = useReadable(menu); return ordering?.timeZone ?? m?.timeZone ?? deviceTz; }
 function useToken() {
   const [token, set] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => set(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => set(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return token;
 }
 /** Follows the order; in a demo, refreshes as soon as the dashboard (this tab or another) changes it. */

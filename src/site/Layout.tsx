@@ -102,7 +102,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <div className="site sheet" data-path={path === '/' ? 'home' : path.slice(1)} data-order={ordersHere ? 'page' : undefined}>
         <a className="skip" href="#main">Skip to content</a>
         <header className="top">
-          <Link to="/" className="top-name">{name}<span className="sr-only">, home</span></Link>
+          <Link to="/" className={`top-name${name.length > 14 ? ' is-long' : ''}${/\S{13,}/.test(name) ? ' long-word' : ''}${name.length > 24 ? ' long-name' : ''}`}>{name}<span className="sr-only">, home</span></Link>
           <nav className="top-menu" aria-label="Main"><MenuLink aria-current={path === '/menu' ? 'true' : undefined}>Menu{last > 0 && <> <span className="fig">1–{last}</span></>}</MenuLink><Link to="/visit" aria-current={path === '/visit' ? 'page' : undefined}>Hours</Link></nav>
           <p className="top-status">{status && (status.tone === 'open' ? status.detail : `${status.head}.`)}</p>
           {ordersHere ? <span className="top-order" /> : <button type="button" className="top-order" onClick={openOrder} aria-haspopup="dialog">{orderWords}</button>}

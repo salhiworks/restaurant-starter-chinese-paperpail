@@ -710,3 +710,16 @@ legend.opt-name { display: block; padding-bottom: 4px; }
 /* The dashboard keeps its own type: this website's heading face stays on the website. */
 :where(.rte-admin) :is(h1, h2, h3, h4) { font-family: inherit; letter-spacing: normal; }
 .rte-admin { font-weight: 400; }
+
+/* A long name is set smaller and wraps between its words, so it is never cut and the buttons keep their place. Shorter names look the same as before. */
+.top-name.is-long { font-size: 18px; white-space: normal; overflow-wrap: anywhere; text-wrap: balance; }
+@media (max-width: 699px) {
+  .top:has(.top-name.is-long) { grid-template-columns: fit-content(62%) 1fr; }
+}
+
+/* One very long word: a little smaller, so it stays in one piece. */
+@media (max-width: 899px) {
+  .top-name.long-word { font-size: 15px; }
+  .top-name.long-name { font-size: 14px; }
+}
+body:has(.long-word) .foot-name { font-size: 26px; }
